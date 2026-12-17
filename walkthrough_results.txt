@@ -1,0 +1,9 @@
+WEEK 03 - WALKTHROUGH REPRODUCTION
+Input: 8 fictional study-hour / quiz-mark pairs defined in this file
+Training rows: 6; test rows: 2
+Learned slope: 6.5400
+Learned intercept: 35.4800
+Test MAE: 0.6400
+Actual test marks: [48, 74]
+Predicted test marks: [48.56, 74.72]
+Observation: predicted marks are numeric because this is a regression task.

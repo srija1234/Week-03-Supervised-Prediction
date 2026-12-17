@@ -1,0 +1,30 @@
+WEEK 03 - CLASSIFICATION RESULTS
+Dataset: scikit-learn built-in Wine dataset
+Features: 13 numeric chemical measurements
+Target: wine class (0, 1, 2); stratified 60/20/20 train/validation/test split
+Preprocessing: StandardScaler fitted inside each training pipeline
+
+Logistic Regression validation accuracy: 1.0000
+KNN (k=5) validation accuracy: 0.9722
+SVM (RBF) validation accuracy: 0.9722
+
+Selected by validation accuracy: Logistic Regression
+Held-out test accuracy: 0.9722
+Held-out classification report:
+              precision    recall  f1-score   support
+
+     class_0       1.00      1.00      1.00        12
+     class_1       0.93      1.00      0.97        14
+     class_2       1.00      0.90      0.95        10
+
+    accuracy                           0.97        36
+   macro avg       0.98      0.97      0.97        36
+weighted avg       0.97      0.97      0.97        36
+
+Held-out confusion matrix:
+[[12  0  0]
+ [ 0 14  0]
+ [ 0  1  9]]
+
+Observation: scaling is important for distance- and margin-based models. Validation scores choose a model; the held-out test score is reported only after selection.
+Limit: this benchmark uses a small teaching dataset and does not establish real-world deployment performance.
